@@ -1,0 +1,477 @@
+group,key,static_hours,matching_months,observed_hours,status
+Dateline Standard Time,Etc/GMT+12,-12,12,-12,consistent
+UTC-11,Etc/GMT+11,-11,12,-11,consistent
+UTC-11,Pacific/Midway,-11,12,-11,consistent
+UTC-11,Pacific/Niue,-11,12,-11,consistent
+UTC-11,Pacific/Pago_Pago,-11,12,-11,consistent
+Hawaiian Standard Time,Etc/GMT+10,-10,12,-10,consistent
+Hawaiian Standard Time,Pacific/Honolulu,-10,12,-10,consistent
+Hawaiian Standard Time,Pacific/Johnston,-10,12,-10,consistent
+Hawaiian Standard Time,Pacific/Rarotonga,-10,12,-10,consistent
+Hawaiian Standard Time,Pacific/Tahiti,-10,12,-10,consistent
+Alaskan Standard Time,America/Anchorage,-8,8,-9 / -8,seasonal
+Alaskan Standard Time,America/Juneau,-8,8,-9 / -8,seasonal
+Alaskan Standard Time,America/Nome,-8,8,-9 / -8,seasonal
+Alaskan Standard Time,America/Sitka,-8,8,-9 / -8,seasonal
+Alaskan Standard Time,America/Yakutat,-8,8,-9 / -8,seasonal
+Pacific Standard Time (Mexico),America/Santa_Isabel,-7,8,-8 / -7,seasonal
+Pacific Daylight Time,America/Los_Angeles,-7,8,-8 / -7,seasonal
+Pacific Daylight Time,America/Tijuana,-7,8,-8 / -7,seasonal
+Pacific Daylight Time,America/Vancouver,-7,10,-8 / -7,seasonal
+Pacific Standard Time,America/Los_Angeles,-8,4,-8 / -7,seasonal
+Pacific Standard Time,America/Tijuana,-8,4,-8 / -7,seasonal
+Pacific Standard Time,America/Vancouver,-8,2,-8 / -7,seasonal
+Pacific Standard Time,PST8PDT,-8,4,-8 / -7,seasonal
+US Mountain Standard Time,America/Creston,-7,12,-7,consistent
+US Mountain Standard Time,America/Dawson,-7,12,-7,consistent
+US Mountain Standard Time,America/Dawson_Creek,-7,12,-7,consistent
+US Mountain Standard Time,America/Hermosillo,-7,12,-7,consistent
+US Mountain Standard Time,America/Phoenix,-7,12,-7,consistent
+US Mountain Standard Time,America/Whitehorse,-7,12,-7,consistent
+US Mountain Standard Time,Etc/GMT+7,-7,12,-7,consistent
+Mountain Standard Time (Mexico),America/Chihuahua,-6,12,-6,consistent
+Mountain Standard Time (Mexico),America/Mazatlan,-6,0,-7,review
+Mountain Standard Time,America/Boise,-6,8,-7 / -6,seasonal
+Mountain Standard Time,America/Cambridge_Bay,-6,8,-7 / -6,seasonal
+Mountain Standard Time,America/Denver,-6,8,-7 / -6,seasonal
+Mountain Standard Time,America/Edmonton,-6,10,-7 / -6,seasonal
+Mountain Standard Time,America/Inuvik,-6,10,-7 / -6,seasonal
+Mountain Standard Time,America/Ojinaga,-6,4,-6 / -5,seasonal
+Mountain Standard Time,America/Yellowknife,-6,10,-7 / -6,seasonal
+Mountain Standard Time,MST7MDT,-6,8,-7 / -6,seasonal
+Central America Standard Time,America/Belize,-6,12,-6,consistent
+Central America Standard Time,America/Costa_Rica,-6,12,-6,consistent
+Central America Standard Time,America/El_Salvador,-6,12,-6,consistent
+Central America Standard Time,America/Guatemala,-6,12,-6,consistent
+Central America Standard Time,America/Managua,-6,12,-6,consistent
+Central America Standard Time,America/Tegucigalpa,-6,12,-6,consistent
+Central America Standard Time,Etc/GMT+6,-6,12,-6,consistent
+Central America Standard Time,Pacific/Galapagos,-6,12,-6,consistent
+Central Standard Time,America/Chicago,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Indiana/Knox,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Indiana/Tell_City,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Matamoros,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Menominee,-5,8,-6 / -5,seasonal
+Central Standard Time,America/North_Dakota/Beulah,-5,8,-6 / -5,seasonal
+Central Standard Time,America/North_Dakota/Center,-5,8,-6 / -5,seasonal
+Central Standard Time,America/North_Dakota/New_Salem,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Rainy_River,-5,10,-6 / -5,seasonal
+Central Standard Time,America/Rankin_Inlet,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Resolute,-5,8,-6 / -5,seasonal
+Central Standard Time,America/Winnipeg,-5,10,-6 / -5,seasonal
+Central Standard Time,CST6CDT,-5,8,-6 / -5,seasonal
+Central Standard Time (Mexico),America/Bahia_Banderas,-5,0,-6,review
+Central Standard Time (Mexico),America/Cancun,-5,12,-5,consistent
+Central Standard Time (Mexico),America/Merida,-5,0,-6,review
+Central Standard Time (Mexico),America/Mexico_City,-5,0,-6,review
+Central Standard Time (Mexico),America/Monterrey,-5,0,-6,review
+Canada Central Standard Time,America/Regina,-6,12,-6,consistent
+Canada Central Standard Time,America/Swift_Current,-6,12,-6,consistent
+SA Pacific Standard Time,America/Bogota,-5,12,-5,consistent
+SA Pacific Standard Time,America/Cayman,-5,12,-5,consistent
+SA Pacific Standard Time,America/Coral_Harbour,-5,12,-5,consistent
+SA Pacific Standard Time,America/Eirunepe,-5,12,-5,consistent
+SA Pacific Standard Time,America/Guayaquil,-5,12,-5,consistent
+SA Pacific Standard Time,America/Jamaica,-5,12,-5,consistent
+SA Pacific Standard Time,America/Lima,-5,12,-5,consistent
+SA Pacific Standard Time,America/Panama,-5,12,-5,consistent
+SA Pacific Standard Time,America/Rio_Branco,-5,12,-5,consistent
+SA Pacific Standard Time,Etc/GMT+5,-5,12,-5,consistent
+Eastern Standard Time,America/Detroit,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Havana,-5,2,-5 / -4,seasonal
+Eastern Standard Time,America/Indiana/Petersburg,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Indiana/Vincennes,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Indiana/Winamac,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Iqaluit,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Kentucky/Monticello,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Louisville,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Montreal,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Nassau,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/New_York,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Nipigon,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Pangnirtung,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Port-au-Prince,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Thunder_Bay,-5,4,-5 / -4,seasonal
+Eastern Standard Time,America/Toronto,-5,4,-5 / -4,seasonal
+Eastern Daylight Time,America/Detroit,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Havana,-4,10,-5 / -4,seasonal
+Eastern Daylight Time,America/Indiana/Petersburg,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Indiana/Vincennes,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Indiana/Winamac,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Iqaluit,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Kentucky/Monticello,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Louisville,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Montreal,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Nassau,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/New_York,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Nipigon,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Pangnirtung,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Port-au-Prince,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Thunder_Bay,-4,8,-5 / -4,seasonal
+Eastern Daylight Time,America/Toronto,-4,8,-5 / -4,seasonal
+US Eastern Standard Time,America/Indiana/Marengo,-5,4,-5 / -4,seasonal
+US Eastern Standard Time,America/Indiana/Vevay,-5,4,-5 / -4,seasonal
+US Eastern Standard Time,America/Indianapolis,-5,4,-5 / -4,seasonal
+Venezuela Standard Time,America/Caracas,-4.5,0,-4,review
+Paraguay Standard Time,America/Asuncion,-4,0,-3,review
+Atlantic Standard Time,America/Glace_Bay,-3,8,-4 / -3,seasonal
+Atlantic Standard Time,America/Goose_Bay,-3,8,-4 / -3,seasonal
+Atlantic Standard Time,America/Halifax,-3,8,-4 / -3,seasonal
+Atlantic Standard Time,America/Moncton,-3,8,-4 / -3,seasonal
+Atlantic Standard Time,America/Thule,-3,8,-4 / -3,seasonal
+Atlantic Standard Time,Atlantic/Bermuda,-3,8,-4 / -3,seasonal
+Central Brazilian Standard Time,America/Campo_Grande,-4,12,-4,consistent
+Central Brazilian Standard Time,America/Cuiaba,-4,12,-4,consistent
+SA Western Standard Time,America/Anguilla,-4,12,-4,consistent
+SA Western Standard Time,America/Antigua,-4,12,-4,consistent
+SA Western Standard Time,America/Aruba,-4,12,-4,consistent
+SA Western Standard Time,America/Barbados,-4,12,-4,consistent
+SA Western Standard Time,America/Blanc-Sablon,-4,12,-4,consistent
+SA Western Standard Time,America/Boa_Vista,-4,12,-4,consistent
+SA Western Standard Time,America/Curacao,-4,12,-4,consistent
+SA Western Standard Time,America/Dominica,-4,12,-4,consistent
+SA Western Standard Time,America/Grand_Turk,-4,8,-5 / -4,seasonal
+SA Western Standard Time,America/Grenada,-4,12,-4,consistent
+SA Western Standard Time,America/Guadeloupe,-4,12,-4,consistent
+SA Western Standard Time,America/Guyana,-4,12,-4,consistent
+SA Western Standard Time,America/Kralendijk,-4,12,-4,consistent
+SA Western Standard Time,America/La_Paz,-4,12,-4,consistent
+SA Western Standard Time,America/Lower_Princes,-4,12,-4,consistent
+SA Western Standard Time,America/Manaus,-4,12,-4,consistent
+SA Western Standard Time,America/Marigot,-4,12,-4,consistent
+SA Western Standard Time,America/Martinique,-4,12,-4,consistent
+SA Western Standard Time,America/Montserrat,-4,12,-4,consistent
+SA Western Standard Time,America/Port_of_Spain,-4,12,-4,consistent
+SA Western Standard Time,America/Porto_Velho,-4,12,-4,consistent
+SA Western Standard Time,America/Puerto_Rico,-4,12,-4,consistent
+SA Western Standard Time,America/Santo_Domingo,-4,12,-4,consistent
+SA Western Standard Time,America/St_Barthelemy,-4,12,-4,consistent
+SA Western Standard Time,America/St_Kitts,-4,12,-4,consistent
+SA Western Standard Time,America/St_Lucia,-4,12,-4,consistent
+SA Western Standard Time,America/St_Thomas,-4,12,-4,consistent
+SA Western Standard Time,America/St_Vincent,-4,12,-4,consistent
+SA Western Standard Time,America/Tortola,-4,12,-4,consistent
+SA Western Standard Time,Etc/GMT+4,-4,12,-4,consistent
+Pacific SA Standard Time,America/Santiago,-4,5,-4 / -3,seasonal
+Pacific SA Standard Time,Antarctica/Palmer,-4,0,-3,review
+Newfoundland Standard Time,America/St_Johns,-2.5,8,-3.5 / -2.5,seasonal
+E. South America Standard Time,America/Sao_Paulo,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Buenos_Aires,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Catamarca,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Cordoba,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Jujuy,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/La_Rioja,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Mendoza,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Rio_Gallegos,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Salta,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/San_Juan,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/San_Luis,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Tucuman,-3,12,-3,consistent
+Argentina Standard Time,America/Argentina/Ushuaia,-3,12,-3,consistent
+Argentina Standard Time,America/Buenos_Aires,-3,12,-3,consistent
+Argentina Standard Time,America/Catamarca,-3,12,-3,consistent
+Argentina Standard Time,America/Cordoba,-3,12,-3,consistent
+Argentina Standard Time,America/Jujuy,-3,12,-3,consistent
+Argentina Standard Time,America/Mendoza,-3,12,-3,consistent
+SA Eastern Standard Time,America/Araguaina,-3,12,-3,consistent
+SA Eastern Standard Time,America/Belem,-3,12,-3,consistent
+SA Eastern Standard Time,America/Cayenne,-3,12,-3,consistent
+SA Eastern Standard Time,America/Fortaleza,-3,12,-3,consistent
+SA Eastern Standard Time,America/Maceio,-3,12,-3,consistent
+SA Eastern Standard Time,America/Paramaribo,-3,12,-3,consistent
+SA Eastern Standard Time,America/Recife,-3,12,-3,consistent
+SA Eastern Standard Time,America/Santarem,-3,12,-3,consistent
+SA Eastern Standard Time,Antarctica/Rothera,-3,12,-3,consistent
+SA Eastern Standard Time,Atlantic/Stanley,-3,12,-3,consistent
+SA Eastern Standard Time,Etc/GMT+3,-3,12,-3,consistent
+Greenland Standard Time,America/Godthab,-3,0,-2 / -1,review
+Montevideo Standard Time,America/Montevideo,-3,12,-3,consistent
+Bahia Standard Time,America/Bahia,-3,12,-3,consistent
+UTC-02,America/Noronha,-2,12,-2,consistent
+UTC-02,Atlantic/South_Georgia,-2,12,-2,consistent
+UTC-02,Etc/GMT+2,-2,12,-2,consistent
+Azores Standard Time,America/Scoresbysund,0,0,-2 / -1,review
+Azores Standard Time,Atlantic/Azores,0,7,-1 / 0,seasonal
+Cape Verde Standard Time,Atlantic/Cape_Verde,-1,12,-1,consistent
+Cape Verde Standard Time,Etc/GMT+1,-1,12,-1,consistent
+Morocco Standard Time,Africa/Casablanca,1,7,0 / 1,seasonal
+Morocco Standard Time,Africa/El_Aaiun,1,7,0 / 1,seasonal
+UTC,America/Danmarkshavn,0,12,0,consistent
+UTC,Etc/GMT,0,12,0,consistent
+GMT Standard Time,Europe/Isle_of_Man,0,5,0 / 1,seasonal
+GMT Standard Time,Europe/Guernsey,0,5,0 / 1,seasonal
+GMT Standard Time,Europe/Jersey,0,5,0 / 1,seasonal
+GMT Standard Time,Europe/London,0,5,0 / 1,seasonal
+British Summer Time,Europe/Isle_of_Man,1,7,0 / 1,seasonal
+British Summer Time,Europe/Guernsey,1,7,0 / 1,seasonal
+British Summer Time,Europe/Jersey,1,7,0 / 1,seasonal
+British Summer Time,Europe/London,1,7,0 / 1,seasonal
+Western European Summer Time,Atlantic/Canary,1,7,0 / 1,seasonal
+Western European Summer Time,Atlantic/Faeroe,1,7,0 / 1,seasonal
+Western European Summer Time,Atlantic/Madeira,1,7,0 / 1,seasonal
+Western European Summer Time,Europe/Dublin,1,7,0 / 1,seasonal
+Western European Summer Time,Europe/Lisbon,1,7,0 / 1,seasonal
+Greenwich Standard Time,Africa/Abidjan,0,12,0,consistent
+Greenwich Standard Time,Africa/Accra,0,12,0,consistent
+Greenwich Standard Time,Africa/Bamako,0,12,0,consistent
+Greenwich Standard Time,Africa/Banjul,0,12,0,consistent
+Greenwich Standard Time,Africa/Bissau,0,12,0,consistent
+Greenwich Standard Time,Africa/Conakry,0,12,0,consistent
+Greenwich Standard Time,Africa/Dakar,0,12,0,consistent
+Greenwich Standard Time,Africa/Freetown,0,12,0,consistent
+Greenwich Standard Time,Africa/Lome,0,12,0,consistent
+Greenwich Standard Time,Africa/Monrovia,0,12,0,consistent
+Greenwich Standard Time,Africa/Nouakchott,0,12,0,consistent
+Greenwich Standard Time,Africa/Ouagadougou,0,12,0,consistent
+Greenwich Standard Time,Africa/Sao_Tome,0,12,0,consistent
+Greenwich Standard Time,Atlantic/Reykjavik,0,12,0,consistent
+Greenwich Standard Time,Atlantic/St_Helena,0,12,0,consistent
+W. Europe Standard Time,Arctic/Longyearbyen,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Amsterdam,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Andorra,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Berlin,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Busingen,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Gibraltar,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Luxembourg,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Malta,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Monaco,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Oslo,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Rome,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/San_Marino,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Stockholm,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Vaduz,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Vatican,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Vienna,2,7,1 / 2,seasonal
+W. Europe Standard Time,Europe/Zurich,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Belgrade,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Bratislava,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Budapest,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Ljubljana,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Podgorica,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Prague,2,7,1 / 2,seasonal
+Central Europe Standard Time,Europe/Tirane,2,7,1 / 2,seasonal
+Romance Standard Time,Africa/Ceuta,2,7,1 / 2,seasonal
+Romance Standard Time,Europe/Brussels,2,7,1 / 2,seasonal
+Romance Standard Time,Europe/Copenhagen,2,7,1 / 2,seasonal
+Romance Standard Time,Europe/Madrid,2,7,1 / 2,seasonal
+Romance Standard Time,Europe/Paris,2,7,1 / 2,seasonal
+Central European Standard Time,Europe/Sarajevo,2,7,1 / 2,seasonal
+Central European Standard Time,Europe/Skopje,2,7,1 / 2,seasonal
+Central European Standard Time,Europe/Warsaw,2,7,1 / 2,seasonal
+Central European Standard Time,Europe/Zagreb,2,7,1 / 2,seasonal
+W. Central Africa Standard Time,Africa/Algiers,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Bangui,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Brazzaville,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Douala,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Kinshasa,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Lagos,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Libreville,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Luanda,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Malabo,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Ndjamena,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Niamey,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Porto-Novo,1,12,1,consistent
+W. Central Africa Standard Time,Africa/Tunis,1,12,1,consistent
+W. Central Africa Standard Time,Etc/GMT-1,1,12,1,consistent
+Namibia Standard Time,Africa/Windhoek,1,0,2,review
+GTB Standard Time,Asia/Nicosia,3,7,2 / 3,seasonal
+GTB Standard Time,Europe/Athens,3,7,2 / 3,seasonal
+GTB Standard Time,Europe/Bucharest,3,7,2 / 3,seasonal
+GTB Standard Time,Europe/Chisinau,3,7,2 / 3,seasonal
+Middle East Standard Time,Asia/Beirut,3,7,2 / 3,seasonal
+Egypt Standard Time,Africa/Cairo,2,6,2 / 3,seasonal
+Syria Standard Time,Asia/Damascus,3,12,3,consistent
+E. Europe Standard Time,Asia/Nicosia,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Athens,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Bucharest,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Chisinau,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Helsinki,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Kyiv,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Mariehamn,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Nicosia,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Riga,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Sofia,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Tallinn,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Uzhhorod,3,0,,unknown key
+E. Europe Standard Time,Europe/Vilnius,3,7,2 / 3,seasonal
+E. Europe Standard Time,Europe/Zaporizhzhia,3,0,,unknown key
+South Africa Standard Time,Africa/Blantyre,2,12,2,consistent
+South Africa Standard Time,Africa/Bujumbura,2,12,2,consistent
+South Africa Standard Time,Africa/Gaborone,2,12,2,consistent
+South Africa Standard Time,Africa/Harare,2,12,2,consistent
+South Africa Standard Time,Africa/Johannesburg,2,12,2,consistent
+South Africa Standard Time,Africa/Kigali,2,12,2,consistent
+South Africa Standard Time,Africa/Lubumbashi,2,12,2,consistent
+South Africa Standard Time,Africa/Lusaka,2,12,2,consistent
+South Africa Standard Time,Africa/Maputo,2,12,2,consistent
+South Africa Standard Time,Africa/Maseru,2,12,2,consistent
+South Africa Standard Time,Africa/Mbabane,2,12,2,consistent
+South Africa Standard Time,Etc/GMT-2,2,12,2,consistent
+FLE Standard Time,Europe/Helsinki,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Kyiv,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Mariehamn,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Riga,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Sofia,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Tallinn,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Uzhhorod,3,0,,unknown key
+FLE Standard Time,Europe/Vilnius,3,7,2 / 3,seasonal
+FLE Standard Time,Europe/Zaporizhzhia,3,0,,unknown key
+Turkey Standard Time,Europe/Istanbul,3,12,3,consistent
+Israel Standard Time,Asia/Jerusalem,3,7,2 / 3,seasonal
+Libya Standard Time,Africa/Tripoli,2,12,2,consistent
+Jordan Standard Time,Asia/Amman,3,12,3,consistent
+Arabic Standard Time,Asia/Baghdad,3,12,3,consistent
+Kaliningrad Standard Time,Europe/Kaliningrad,3,0,2,review
+Arab Standard Time,Asia/Aden,3,12,3,consistent
+Arab Standard Time,Asia/Bahrain,3,12,3,consistent
+Arab Standard Time,Asia/Kuwait,3,12,3,consistent
+Arab Standard Time,Asia/Qatar,3,12,3,consistent
+Arab Standard Time,Asia/Riyadh,3,12,3,consistent
+E. Africa Standard Time,Africa/Addis_Ababa,3,12,3,consistent
+E. Africa Standard Time,Africa/Asmera,3,12,3,consistent
+E. Africa Standard Time,Africa/Dar_es_Salaam,3,12,3,consistent
+E. Africa Standard Time,Africa/Djibouti,3,12,3,consistent
+E. Africa Standard Time,Africa/Juba,3,0,2,review
+E. Africa Standard Time,Africa/Kampala,3,12,3,consistent
+E. Africa Standard Time,Africa/Khartoum,3,0,2,review
+E. Africa Standard Time,Africa/Mogadishu,3,12,3,consistent
+E. Africa Standard Time,Africa/Nairobi,3,12,3,consistent
+E. Africa Standard Time,Antarctica/Syowa,3,12,3,consistent
+E. Africa Standard Time,Etc/GMT-3,3,12,3,consistent
+E. Africa Standard Time,Indian/Antananarivo,3,12,3,consistent
+E. Africa Standard Time,Indian/Comoro,3,12,3,consistent
+E. Africa Standard Time,Indian/Mayotte,3,12,3,consistent
+Moscow Standard Time,Europe/Kirov,3,12,3,consistent
+Moscow Standard Time,Europe/Moscow,3,12,3,consistent
+Moscow Standard Time,Europe/Simferopol,3,12,3,consistent
+Moscow Standard Time,Europe/Volgograd,3,12,3,consistent
+Moscow Standard Time,Europe/Minsk,3,12,3,consistent
+Samara Time,Europe/Astrakhan,4,12,4,consistent
+Samara Time,Europe/Samara,4,12,4,consistent
+Samara Time,Europe/Ulyanovsk,4,12,4,consistent
+Iran Standard Time,Asia/Tehran,4.5,0,3.5,review
+Arabian Standard Time,Asia/Dubai,4,12,4,consistent
+Arabian Standard Time,Asia/Muscat,4,12,4,consistent
+Arabian Standard Time,Etc/GMT-4,4,12,4,consistent
+Azerbaijan Standard Time,Asia/Baku,5,0,4,review
+Mauritius Standard Time,Indian/Mahe,4,12,4,consistent
+Mauritius Standard Time,Indian/Mauritius,4,12,4,consistent
+Mauritius Standard Time,Indian/Reunion,4,12,4,consistent
+Georgian Standard Time,Asia/Tbilisi,4,12,4,consistent
+Caucasus Standard Time,Asia/Yerevan,4,12,4,consistent
+Afghanistan Standard Time,Asia/Kabul,4.5,12,4.5,consistent
+West Asia Standard Time,Antarctica/Mawson,5,12,5,consistent
+West Asia Standard Time,Asia/Aqtau,5,12,5,consistent
+West Asia Standard Time,Asia/Aqtobe,5,12,5,consistent
+West Asia Standard Time,Asia/Ashgabat,5,12,5,consistent
+West Asia Standard Time,Asia/Dushanbe,5,12,5,consistent
+West Asia Standard Time,Asia/Oral,5,12,5,consistent
+West Asia Standard Time,Asia/Samarkand,5,12,5,consistent
+West Asia Standard Time,Asia/Tashkent,5,12,5,consistent
+West Asia Standard Time,Etc/GMT-5,5,12,5,consistent
+West Asia Standard Time,Indian/Kerguelen,5,12,5,consistent
+West Asia Standard Time,Indian/Maldives,5,12,5,consistent
+Yekaterinburg Time,Asia/Yekaterinburg,5,12,5,consistent
+Pakistan Standard Time,Asia/Karachi,5,12,5,consistent
+India Standard Time,Asia/Kolkata,5.5,12,5.5,consistent
+India Standard Time,Asia/Calcutta,5.5,12,5.5,consistent
+Sri Lanka Standard Time,Asia/Colombo,5.5,12,5.5,consistent
+Nepal Standard Time,Asia/Kathmandu,5.75,12,5.75,consistent
+Central Asia Standard Time,Antarctica/Vostok,6,0,5,review
+Central Asia Standard Time,Asia/Almaty,6,0,5,review
+Central Asia Standard Time,Asia/Bishkek,6,12,6,consistent
+Central Asia Standard Time,Asia/Qyzylorda,6,0,5,review
+Central Asia Standard Time,Asia/Urumqi,6,12,6,consistent
+Central Asia Standard Time,Etc/GMT-6,6,12,6,consistent
+Central Asia Standard Time,Indian/Chagos,6,12,6,consistent
+Bangladesh Standard Time,Asia/Dhaka,6,12,6,consistent
+Bangladesh Standard Time,Asia/Thimphu,6,12,6,consistent
+Myanmar Standard Time,Asia/Rangoon,6.5,12,6.5,consistent
+Myanmar Standard Time,Indian/Cocos,6.5,12,6.5,consistent
+SE Asia Standard Time,Antarctica/Davis,7,12,7,consistent
+SE Asia Standard Time,Asia/Bangkok,7,12,7,consistent
+SE Asia Standard Time,Asia/Hovd,7,12,7,consistent
+SE Asia Standard Time,Asia/Jakarta,7,12,7,consistent
+SE Asia Standard Time,Asia/Phnom_Penh,7,12,7,consistent
+SE Asia Standard Time,Asia/Pontianak,7,12,7,consistent
+SE Asia Standard Time,Asia/Saigon,7,12,7,consistent
+SE Asia Standard Time,Asia/Vientiane,7,12,7,consistent
+SE Asia Standard Time,Etc/GMT-7,7,12,7,consistent
+SE Asia Standard Time,Indian/Christmas,7,12,7,consistent
+N. Central Asia Standard Time,Asia/Novokuznetsk,7,12,7,consistent
+N. Central Asia Standard Time,Asia/Novosibirsk,7,12,7,consistent
+N. Central Asia Standard Time,Asia/Omsk,7,0,6,review
+N. Central Asia Standard Time,Asia/Tomsk,7,12,7,consistent
+China Standard Time,Asia/Hong_Kong,8,12,8,consistent
+China Standard Time,Asia/Macau,8,12,8,consistent
+China Standard Time,Asia/Shanghai,8,12,8,consistent
+North Asia Standard Time,Asia/Krasnoyarsk,8,0,7,review
+Singapore Standard Time,Asia/Brunei,8,12,8,consistent
+Singapore Standard Time,Asia/Kuala_Lumpur,8,12,8,consistent
+Singapore Standard Time,Asia/Kuching,8,12,8,consistent
+Singapore Standard Time,Asia/Makassar,8,12,8,consistent
+Singapore Standard Time,Asia/Manila,8,12,8,consistent
+Singapore Standard Time,Asia/Singapore,8,12,8,consistent
+Singapore Standard Time,Etc/GMT-8,8,12,8,consistent
+W. Australia Standard Time,Antarctica/Casey,8,12,8,consistent
+W. Australia Standard Time,Australia/Perth,8,12,8,consistent
+Taipei Standard Time,Asia/Taipei,8,12,8,consistent
+Ulaanbaatar Standard Time,Asia/Choibalsan,8,12,8,consistent
+Ulaanbaatar Standard Time,Asia/Ulaanbaatar,8,12,8,consistent
+North Asia East Standard Time,Asia/Irkutsk,8,12,8,consistent
+Japan Standard Time,Asia/Dili,9,12,9,consistent
+Japan Standard Time,Asia/Jayapura,9,12,9,consistent
+Japan Standard Time,Asia/Tokyo,9,12,9,consistent
+Japan Standard Time,Etc/GMT-9,9,12,9,consistent
+Japan Standard Time,Pacific/Palau,9,12,9,consistent
+Korea Standard Time,Asia/Pyongyang,9,12,9,consistent
+Korea Standard Time,Asia/Seoul,9,12,9,consistent
+Cen. Australia Standard Time,Australia/Adelaide,9.5,6,9.5 / 10.5,seasonal
+Cen. Australia Standard Time,Australia/Broken_Hill,9.5,6,9.5 / 10.5,seasonal
+AUS Central Standard Time,Australia/Darwin,9.5,12,9.5,consistent
+E. Australia Standard Time,Australia/Brisbane,10,12,10,consistent
+E. Australia Standard Time,Australia/Lindeman,10,12,10,consistent
+AUS Eastern Standard Time,Australia/Melbourne,10,6,10 / 11,seasonal
+AUS Eastern Standard Time,Australia/Sydney,10,6,10 / 11,seasonal
+West Pacific Standard Time,Antarctica/DumontDUrville,10,12,10,consistent
+West Pacific Standard Time,Etc/GMT-10,10,12,10,consistent
+West Pacific Standard Time,Pacific/Guam,10,12,10,consistent
+West Pacific Standard Time,Pacific/Port_Moresby,10,12,10,consistent
+West Pacific Standard Time,Pacific/Saipan,10,12,10,consistent
+West Pacific Standard Time,Pacific/Truk,10,12,10,consistent
+Tasmania Standard Time,Australia/Currie,10,6,10 / 11,seasonal
+Tasmania Standard Time,Australia/Hobart,10,6,10 / 11,seasonal
+Yakutsk Standard Time,Asia/Chita,9,12,9,consistent
+Yakutsk Standard Time,Asia/Khandyga,9,12,9,consistent
+Yakutsk Standard Time,Asia/Yakutsk,9,12,9,consistent
+Central Pacific Standard Time,Antarctica/Macquarie,11,6,10 / 11,seasonal
+Central Pacific Standard Time,Etc/GMT-11,11,12,11,consistent
+Central Pacific Standard Time,Pacific/Efate,11,12,11,consistent
+Central Pacific Standard Time,Pacific/Guadalcanal,11,12,11,consistent
+Central Pacific Standard Time,Pacific/Kosrae,11,12,11,consistent
+Central Pacific Standard Time,Pacific/Noumea,11,12,11,consistent
+Central Pacific Standard Time,Pacific/Ponape,11,12,11,consistent
+Vladivostok Standard Time,Asia/Ust-Nera,10,12,10,consistent
+Vladivostok Standard Time,Asia/Vladivostok,10,12,10,consistent
+Sakhalin Standard Time,Asia/Sakhalin,11,12,11,consistent
+New Zealand Standard Time,Antarctica/McMurdo,12,6,12 / 13,seasonal
+New Zealand Standard Time,Pacific/Auckland,12,6,12 / 13,seasonal
+UTC+12,Etc/GMT-12,12,12,12,consistent
+UTC+12,Pacific/Funafuti,12,12,12,consistent
+UTC+12,Pacific/Kwajalein,12,12,12,consistent
+UTC+12,Pacific/Majuro,12,12,12,consistent
+UTC+12,Pacific/Nauru,12,12,12,consistent
+UTC+12,Pacific/Tarawa,12,12,12,consistent
+UTC+12,Pacific/Wake,12,12,12,consistent
+UTC+12,Pacific/Wallis,12,12,12,consistent
+Fiji Standard Time,Pacific/Fiji,12,12,12,consistent
+Magadan Standard Time,Asia/Anadyr,12,12,12,consistent
+Magadan Standard Time,Asia/Kamchatka,12,12,12,consistent
+Magadan Standard Time,Asia/Magadan,12,0,11,review
+Magadan Standard Time,Asia/Srednekolymsk,12,0,11,review
+Kamchatka Standard Time,Asia/Kamchatka,13,0,12,review
+Tonga Standard Time,Etc/GMT-13,13,12,13,consistent
+Tonga Standard Time,Pacific/Enderbury,13,12,13,consistent
+Tonga Standard Time,Pacific/Fakaofo,13,12,13,consistent
+Tonga Standard Time,Pacific/Tongatapu,13,12,13,consistent
+Samoa Standard Time,Pacific/Apia,13,12,13,consistent
